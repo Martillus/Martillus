@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hi, I'm Martillus
 
-<!--
-**Martillus/Martillus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build web apps and AI tools, mostly for sports coaches and small businesses in Spain.
 
-Here are some ideas to get you started:
+### What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Padel Software](https://github.com/Martillus/Padel-Software)**: AI video analysis for padel coaches. Upload a match video and get a report per player. Python analysis engine and Next.js web app. Work in progress. [Website](https://padel-software-web.vercel.app)
+
+**[Foco Web Studio](https://github.com/Martillus/Nuestra-Web-aura-)**: custom, animated and fast websites for small businesses. [Visit the site](https://foco-web-studio.vercel.app)
+
+**[SpaceEdu](https://github.com/Martillus/Ejemplo-video)**: a single-page demo about the planets.
+
+### Tools
+
+Python, TypeScript, Next.js, HTML and CSS. I work with AI coding assistants such as Claude.
