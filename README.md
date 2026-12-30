@@ -14,6 +14,8 @@ I build web apps and AI tools, mostly for sports coaches and small businesses in
 
 **[Tablib](https://github.com/jazzband/tablib/pull/809)**: fix for a crash when exporting wide, mostly empty tables to reStructuredText, with a regression test. Prepared with AI assistance. Pull request open, waiting for review.
 
+**[python-metar](https://github.com/python-metar/python-metar/pull/228)**: fix so that visibility of a fraction of a mile no longer shows as zero in decoded airport weather reports, with tests. Prepared with AI assistance. Pull request open, waiting for review.
+
 ### Tools
 
 Python, TypeScript, Next.js, HTML and CSS. I work with AI coding assistants such as Claude.
