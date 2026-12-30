@@ -12,9 +12,11 @@ I build web apps and AI tools, mostly for sports coaches and small businesses in
 
 ### Open source contributions
 
-**[Tablib](https://github.com/jazzband/tablib/pull/809)**: fix for a crash when exporting wide, mostly empty tables to reStructuredText, with a regression test. Prepared with AI assistance. Pull request open, waiting for review.
+**[python-metar](https://github.com/python-metar/python-metar/pull/228)**: fix so that visibility of a fraction of a mile no longer shows as zero in decoded airport weather reports, with tests. Prepared with AI assistance. Accepted and merged on 30 December 2026.
 
-**[python-metar](https://github.com/python-metar/python-metar/pull/228)**: fix so that visibility of a fraction of a mile no longer shows as zero in decoded airport weather reports, with tests. Prepared with AI assistance. Approved by a maintainer, waiting to be merged.
+**[pyspellchecker](https://github.com/barrust/pyspellchecker/pull/227)**: fix so that a compressed dictionary can be reopened under the same name it was saved with, with tests. Prepared with AI assistance. Pull request open, waiting for review.
+
+**[Tablib](https://github.com/jazzband/tablib/pull/809)**: fix for a crash when exporting wide, mostly empty tables to reStructuredText, with a regression test. Prepared with AI assistance. Pull request open, waiting for review.
 
 ### Tools
 
