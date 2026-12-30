@@ -10,6 +10,10 @@ I build web apps and AI tools, mostly for sports coaches and small businesses in
 
 **[SpaceEdu](https://github.com/Martillus/Ejemplo-video)**: a single-page demo about the planets.
 
+### Open source contributions
+
+**[Tablib](https://github.com/jazzband/tablib/pull/809)**: fix for a crash when exporting wide, mostly empty tables to reStructuredText, with a regression test. Prepared with AI assistance. Pull request open, waiting for review.
+
 ### Tools
 
 Python, TypeScript, Next.js, HTML and CSS. I work with AI coding assistants such as Claude.
