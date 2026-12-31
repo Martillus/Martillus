@@ -14,9 +14,13 @@ I build web apps and AI tools, mostly for sports coaches and small businesses in
 
 **[python-metar](https://github.com/python-metar/python-metar/pull/228)**: fix so that visibility of a fraction of a mile no longer shows as zero in decoded airport weather reports, with tests. Prepared with AI assistance. Accepted and merged on 30 December 2026.
 
-**[pyspellchecker](https://github.com/barrust/pyspellchecker/pull/227)**: fix so that a compressed dictionary can be reopened under the same name it was saved with, with tests. Prepared with AI assistance. Pull request open, waiting for review.
+**[pyspellchecker](https://github.com/barrust/pyspellchecker/pull/227)**: fix so that a compressed dictionary can be reopened under the same name it was saved with, with tests. Prepared with AI assistance. Accepted and merged on 30 December 2026, released in version 0.9.2.
 
 **[Tablib](https://github.com/jazzband/tablib/pull/809)**: fix for a crash when exporting wide, mostly empty tables to reStructuredText, with a regression test. Prepared with AI assistance. Pull request open, waiting for review.
+
+**[adif-parser-ts](https://github.com/k0swe/adif-parser-ts/pull/870)**: fix so that exporting the same amateur radio log twice keeps its title, with tests. Prepared with AI assistance. Pull request open, waiting for review.
+
+**[PlayCanvas Engine](https://github.com/playcanvas/engine/pull/10527)**: fix so that swapping a sprite during an animation keeps its timing, with tests. Prepared with AI assistance. Pull request open, waiting for review.
 
 ### Tools
 
