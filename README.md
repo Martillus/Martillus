@@ -22,6 +22,10 @@ I build web apps and AI tools, mostly for sports coaches and small businesses in
 
 **[PlayCanvas Engine](https://github.com/playcanvas/engine/pull/10527)**: fix so that swapping a sprite during an animation keeps its timing, with tests. Prepared with AI assistance. Pull request open, waiting for review.
 
+**[pypuz](https://github.com/crosswordnexus/pypuz/pull/32)**: fix so that formatted crossword clues starting on a new line are no longer lost when a JPZ file is opened, with tests. Prepared with AI assistance. Pull request open, waiting for review.
+
+**[habanero](https://github.com/sckott/habanero/pull/242)**: fix so that one slow citation no longer stops a whole list from being fetched, with tests. Prepared with AI assistance. Pull request open, waiting for review.
+
 ### Tools
 
 Python, TypeScript, Next.js, HTML and CSS. I work with AI coding assistants such as Claude.
